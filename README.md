@@ -6,11 +6,11 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=00F7FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=subhambxt03&label=Profile%20Views&color=00F7FF&style=for-the-badge" />
 
 <br><br>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://shubhamm-dev.netlify.app/">
 <img src="https://img.shields.io/badge/🚀%20LIVE%20PORTFOLIO-Visit%20Now-FFAE24?style=for-the-badge&logo=google-chrome&logoColor=white">
 </a>
 
@@ -36,19 +36,17 @@ It also uses modern browser APIs to provide a better experience across desktop a
 
 <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 
-### ✨ Features
+<br>
 
-* 🎧 Custom audio player
-* 🎵 Multiple playlists
-* 📱 Responsive mobile UI
-* 🔊 Media Session API
-* ⚡ Optimized media assets
+<a href="https://himalayan-echo.netlify.app/">
+<img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
 
-<a href="YOUR_HIMALAYAN_ECHO_REPO">
-<img src="https://img.shields.io/badge/View%20Project-00C853?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://github.com/subhambxt03/Himalayan-Echo.git">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -69,16 +67,14 @@ The project combines a modern React frontend with a Python backend and database 
 <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white">
 <img src="https://img.shields.io/badge/TMDB-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white">
 
-### ✨ Features
+<br>
 
-* 🎬 Movie recommendations
-* 🔐 JWT authentication
-* ❤️ Personal watchlist
-* 🌐 TMDB API integration
-* 📱 Responsive interface
+<a href="https://movieessverse.netlify.app/">
+<img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
 
-<a href="YOUR_MOVIEVERSE_REPO">
-<img src="https://img.shields.io/badge/View%20Project-00C853?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://github.com/subhambxt03/MovieVerse.git">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -89,12 +85,9 @@ The project combines a modern React frontend with a Python backend and database 
 
 <td width="50%" valign="top">
 
-## 🤖 AI Resume Analyzer
+## 🤖 Neura-AI
 
-AI Resume Analyzer is an AI-powered platform designed to help users understand and improve their resumes.
-The application analyzes uploaded resumes and provides useful insights related to ATS compatibility.
-It presents resume information through a simple dashboard that makes the analysis easy to understand.
-The project combines a modern frontend with a Python backend and database support.
+NEURA CHAT is a modern full-stack AI chat application built for intelligent conversations and personalized interactions. It supports real-time AI responses, file processing, and conversation history using Groq’s LLaMA 3.1 model. Built with React.js, FastAPI, Python, and MySQL, it provides a responsive and seamless chat experience.
 
 ### 🛠️ Tech Stack
 
@@ -102,17 +95,17 @@ The project combines a modern frontend with a Python backend and database suppor
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B">
 <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white">
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white">
 
-### ✨ Features
 
-* 📄 Resume analysis
-* 🎯 ATS scoring
-* 💡 Resume insights
-* 📊 Analysis dashboard
-* 👤 User-focused interface
+<br>
 
-<a href="YOUR_RESUME_ANALYZER_REPO">
-<img src="https://img.shields.io/badge/View%20Project-00C853?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://neura-aii.netlify.app/">
+<img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
+
+<a href="https://github.com/subhambxt03/neura-AI.git">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -133,16 +126,15 @@ The responsive dashboard is designed to work smoothly across desktop, tablet and
 <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
 <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white">
 
-### ✨ Features
 
-* 👤 GitHub profile analysis
-* 📦 Repository statistics
-* 📈 Interactive charts
-* 💻 Developer dashboard
-* 📱 Responsive design
+<br>
 
-<a href="YOUR_GITHUB_VISUALIZER_REPO">
-<img src="https://img.shields.io/badge/View%20Project-00C853?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://explore-git-visuals.netlify.app/">
+<img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
+
+<a href="https://github.com/subhambxt03/Explore-GIt-VIsual.git">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -153,58 +145,57 @@ The responsive dashboard is designed to work smoothly across desktop, tablet and
 
 <td width="50%" valign="top">
 
-## 💬 VibeChat
+## 💬 Weather-Web-Application
 
-VibeChat is a modern communication platform focused on creating a simple and interactive chatting experience.
-The interface is designed around smooth navigation and a clean messaging workflow.
-It provides a responsive experience that adapts to different screen sizes and devices.
-The project demonstrates frontend development skills along with JavaScript and Node.js integration.
+A real-time weather web app showing current conditions, forecasts, AQI, sunrise/sunset, and detailed weather metrics.
+Includes city search, geolocation, search history, theme switching, and an interactive Leaflet.js map.
+Built with HTML, CSS, JavaScript, OpenWeatherMap API, and Leaflet.js.
 
 ### 🛠️ Tech Stack
 
-<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"> 
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000"> 
+<img src="https://img.shields.io/badge/Weather%20API-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"> 
+<img src="https://img.shields.io/badge/Leaflet.js-199900?style=for-the-badge&logo=leaflet&logoColor=white">
 
-### ✨ Features
+<br>
 
-* 💬 Modern chat interface
-* ⚡ Interactive messaging
-* 📱 Responsive design
-* 🎨 Clean UI
-* 🔄 Dynamic interactions
+<a href="https://realtime-weatherapplication.netlify.app/">
+<img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
 
-<a href="YOUR_VIBECHAT_REPO">
-<img src="https://img.shields.io/badge/View%20Project-00C853?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://github.com/subhambxt03/Weather-Web-Application.git">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
 
 <td width="50%" valign="top">
 
-## ✈️ Travel Planner
+## AirPure - Real-Time Air Pollution Monitoring System
 
-Travel Planner is a responsive web application created to make organizing destinations and travel information easier.
-Users can explore destinations and organize important information through a clean and intuitive interface.
-The application focuses on responsive layouts, interactive components and a simple user experience.
-It demonstrates practical frontend development using modern web technologies.
+AirPure is a full-stack air pollution monitoring platform that provides real-time AQI data, city comparisons, interactive maps, reports, and personalized alerts.
+It uses OpenWeatherMap API data to monitor air quality and presents pollution insights through an intuitive dashboard.
+Built with React.js, Node.js, Express.js, JWT, and OpenWeatherMap API.
 
-### 🛠️ Tech Stack
+###  Tech Stack
+
+###  Tech Stack
 
 <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white">
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white">
+<img src="https://img.shields.io/badge/OpenWeatherMap-FF6F00?style=for-the-badge&logo=googlecloud&logoColor=white">
+<br>
 
-### ✨ Features
+<a href="https://github.com/subhambxt03/AirPure-AQI-System.git">
+<img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
 
-* 🌍 Destination planning
-* 🗺️ Travel information
-* 🖱️ Interactive UI
-* 📱 Responsive interface
-* ✨ Clean user experience
-
-<a href="YOUR_TRAVEL_PLANNER_REPO">
-<img src="https://img.shields.io/badge/View%20Project-00C853?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://airpure-aqi-system.netlify.app/">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -214,39 +205,37 @@ It demonstrates practical frontend development using modern web technologies.
 
 ---
 
-# 💻 Tech Stack
+## Divine-Uttarakhand
 
-<div align="center">
+Divine Uttarakhand is a React.js frontend project showcasing the spiritual, cultural, and natural beauty of Uttarakhand (Devbhoomi – the Land of the Gods).
+It highlights sacred temples, pilgrimage destinations, mountains, and the cultural identity of Uttarakhand through a calm and clean interface.
 
-### ⚛️ Frontend
 
+###  Tech Stack
+
+<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000">
-<img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white">
+<br>
 
-<br><br>
+<a href="https://divine-uttarakhand.netlify.app/">
+<img src="https://img.shields.io/badge/🌐%20Live%20Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
 
-### 🐍 Backend
+<a href="https://github.com/subhambxt03/subhambxt03-Divine-Uttarakhand.git">
+<img src="https://img.shields.io/badge/💻%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white">
-<img src="https://img.shields.io/badge/REST%20API-FF6F00?style=for-the-badge&logo=postman&logoColor=white">
+</td>
 
-<br><br>
+</tr>
+</table>
 
-### 🗄️ Database
-
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
-
-<br><br>
-
-### ⚡ Tools & Technologies
+## ⚡ Tools & Technologies
 
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=FFD62E">
 <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white">
@@ -255,7 +244,7 @@ It demonstrates practical frontend development using modern web technologies.
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=000000">
 
 </div>
 
@@ -288,13 +277,13 @@ It demonstrates practical frontend development using modern web technologies.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="180">
+<img src="https://github-readme-stats.vercel.app/api?username=subhambxt03&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" height="180">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&border_radius=15" height="180">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=subhambxt03&theme=tokyonight&hide_border=true&border_radius=15" height="180">
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="180">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subhambxt03&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" height="180">
 
 </div>
 
@@ -308,11 +297,11 @@ It demonstrates practical frontend development using modern web technologies.
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/subhambxt03">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://shubhamm-dev.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-FFAE24?style=for-the-badge&logo=google-chrome&logoColor=white">
 </a>
 
